@@ -1,0 +1,99 @@
+{
+  "appName": "اکسپو هاب",
+  "tagline": "سامانه ملی مدیریت نمایشگاه",
+  "nav": {
+    "home": "خانه",
+    "exhibitions": "نمایشگاه‌ها",
+    "booths": "غرفه‌ها",
+    "sessions": "جلسات",
+    "about": "درباره ما",
+    "login": "ورود",
+    "register": "ثبت نام",
+    "logout": "خروج",
+    "dashboard": "داشبورد"
+  },
+  "actions": {
+    "save": "ذخیره",
+    "cancel": "لغو",
+    "delete": "حذف",
+    "edit": "ویرایش",
+    "view": "مشاهده",
+    "create": "ایجاد",
+    "submit": "ارسال",
+    "back": "بازگشت",
+    "next": "بعدی",
+    "close": "بستن",
+    "confirm": "تأیید",
+    "search": "جستجو",
+    "filter": "فیلتر",
+    "export": "خروجی",
+    "upload": "بارگذاری",
+    "add": "افزودن",
+    "remove": "حذف",
+    "approve": "تأیید",
+    "reject": "رد",
+    "refresh": "بروزرسانی"
+  },
+  "status": {
+    "active": "فعال",
+    "inactive": "غیرفعال",
+    "pending": "در انتظار",
+    "approved": "تأیید شده",
+    "rejected": "رد شده",
+    "draft": "پیش‌نویس",
+    "published": "منتشر شده",
+    "ongoing": "در حال برگزاری",
+    "completed": "پایان یافته",
+    "live": "زنده",
+    "offline": "آفلاین"
+  },
+  "pagination": {
+    "showing": "نمایش",
+    "of": "از",
+    "results": "نتیجه",
+    "rowsPerPage": "ردیف در صفحه"
+  },
+  "theme": {
+    "light": "روشن",
+    "dark": "تاریک",
+    "toggle": "تغییر تم"
+  },
+  "language": {
+    "en": "English",
+    "fa": "فارسی",
+    "select": "انتخاب زبان"
+  },
+  "notifications": {
+    "title": "اعلان‌ها",
+    "markAllRead": "علامت خواندن همه",
+    "noNotifications": "اعلانی وجود ندارد",
+    "newMessage": "پیام جدید",
+    "exhibitorApproved": "غرفه‌دار تأیید شد",
+    "sessionReminder": "یادآوری جلسه"
+  },
+  "errors": {
+    "required": "این فیلد الزامی است",
+    "invalidEmail": "آدرس ایمیل نامعتبر است",
+    "minLength": "حداقل {{count}} کاراکتر",
+    "maxLength": "حداکثر {{count}} کاراکتر",
+    "notFound": "یافت نشد",
+    "accessDenied": "دسترسی محدود",
+    "accessDeniedDesc": "شما اجازه مشاهده این صفحه را ندارید.",
+    "goHome": "رفتن به خانه"
+  },
+  "table": {
+    "noData": "داده‌ای موجود نیست",
+    "loading": "در حال بارگذاری..."
+  },
+  "confirm": {
+    "deleteTitle": "تأیید حذف",
+    "deleteDesc": "آیا مطمئن هستید که می‌خواهید این مورد را حذف کنید؟"
+  },
+  "roles": {
+    "admin": "مدیر سیستم",
+    "organizer": "برگزارکننده",
+    "moderator": "ناظر",
+    "exhibitor": "غرفه‌دار",
+    "visitor": "بازدیدکننده"
+  }
+}

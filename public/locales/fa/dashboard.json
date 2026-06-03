@@ -1,0 +1,233 @@
+{
+  "sidebar": {
+    "overview": "نمای کلی",
+    "users": "کاربران",
+    "createOrganizer": "ایجاد برگزارکننده",
+    "analytics": "آنالیتیکس",
+    "exhibitions": "نمایشگاه‌ها",
+    "exhibitors": "غرفه‌داران",
+    "boothAssignment": "تخصیص غرفه",
+    "sessions": "جلسات",
+    "liveControl": "کنترل زنده",
+    "approvals": "تأییدیه‌ها",
+    "chatMonitor": "مانیتور چت",
+    "checkIn": "ورود بازدیدکنندگان",
+    "myBooth": "غرفه من",
+    "content": "محتوا",
+    "chat": "چت",
+    "leads": "سرنخ‌ها",
+    "myTickets": "بلیط‌های من",
+    "joinedExhibitions": "نمایشگاه‌های بازدید شده",
+    "bookmarks": "نشانک‌ها",
+    "chatHistory": "تاریخچه چت",
+    "reminders": "یادآوری‌ها",
+    "profile": "پروفایل",
+    "settings": "تنظیمات"
+  },
+  "admin": {
+    "overview": {
+      "title": "نمای کلی سیستم",
+      "totalUsers": "کل کاربران",
+      "totalExhibitions": "کل نمایشگاه‌ها",
+      "activeExhibitions": "نمایشگاه‌های فعال",
+      "totalVisitors": "کل بازدیدکنندگان",
+      "recentActivity": "فعالیت‌های اخیر"
+    },
+    "users": {
+      "title": "مدیریت کاربران",
+      "addUser": "افزودن کاربر",
+      "name": "نام",
+      "email": "ایمیل",
+      "role": "نقش",
+      "status": "وضعیت",
+      "joined": "عضویت",
+      "actions": "عملیات"
+    },
+    "createOrganizer": {
+      "title": "ایجاد برگزارکننده",
+      "subtitle": "ایجاد یک حساب برگزارکننده جدید",
+      "name": "نام کامل",
+      "email": "ایمیل",
+      "organization": "نام سازمان",
+      "phone": "تلفن",
+      "submit": "ایجاد برگزارکننده"
+    },
+    "analytics": {
+      "title": "آنالیتیکس سیستم",
+      "userGrowth": "رشد کاربران",
+      "exhibitionStats": "آمار نمایشگاه‌ها",
+      "visitorTrends": "روند بازدیدکنندگان"
+    }
+  },
+  "organizer": {
+    "exhibitions": {
+      "title": "نمایشگاه‌های من",
+      "create": "ایجاد نمایشگاه",
+      "name": "نام نمایشگاه",
+      "type": "نوع",
+      "startDate": "تاریخ شروع",
+      "endDate": "تاریخ پایان",
+      "status": "وضعیت",
+      "physical": "حضوری",
+      "virtual": "مجازی",
+      "hybrid": "ترکیبی"
+    },
+    "exhibitors": {
+      "title": "غرفه‌داران",
+      "company": "شرکت",
+      "contact": "تماس",
+      "boothNo": "شماره غرفه",
+      "status": "وضعیت",
+      "manage": "مدیریت"
+    },
+    "boothAssignment": {
+      "title": "تخصیص غرفه",
+      "available": "غرفه‌های موجود",
+      "assigned": "تخصیص داده شده",
+      "unassigned": "تخصیص داده نشده",
+      "boothId": "شناسه غرفه",
+      "size": "اندازه",
+      "assignTo": "تخصیص به"
+    },
+    "sessions": {
+      "title": "جلسات",
+      "createSession": "ایجاد جلسه",
+      "sessionTitle": "عنوان",
+      "speaker": "سخنران",
+      "startTime": "زمان شروع",
+      "duration": "مدت (دقیقه)",
+      "room": "سالن / لینک"
+    },
+    "analytics": {
+      "title": "آنالیتیکس نمایشگاه",
+      "visitors": "بازدیدکنندگان",
+      "boothVisits": "بازدید غرفه‌ها",
+      "sessionAttendance": "حضور در جلسات",
+      "leads": "سرنخ‌های ایجاد شده"
+    }
+  },
+  "moderator": {
+    "liveControl": {
+      "title": "پنل کنترل زنده",
+      "onlineNow": "آنلاین اکنون",
+      "activeBooths": "غرفه‌های فعال",
+      "activeSessions": "جلسات فعال",
+      "startExhibition": "شروع نمایشگاه",
+      "pauseExhibition": "توقف نمایشگاه",
+      "endExhibition": "پایان نمایشگاه"
+    },
+    "approvals": {
+      "title": "تأییدیه‌های غرفه‌دار",
+      "pending": "در انتظار تأیید",
+      "company": "شرکت",
+      "exhibition": "نمایشگاه",
+      "submitted": "ارسال شده",
+      "approve": "تأیید",
+      "reject": "رد"
+    },
+    "chatMonitor": {
+      "title": "مانیتور چت",
+      "allChats": "همه مکالمات",
+      "booth": "غرفه",
+      "messages": "پیام‌ها",
+      "lastActivity": "آخرین فعالیت",
+      "view": "مشاهده"
+    },
+    "checkIn": {
+      "title": "ورود بازدیدکنندگان",
+      "scan": "اسکن QR کد",
+      "manual": "ورود دستی",
+      "ticketCode": "کد بلیط",
+      "verify": "تأیید",
+      "checkedIn": "ورود کرده",
+      "total": "کل ثبت‌نام شده",
+      "recentCheckIns": "ورودهای اخیر"
+    }
+  },
+  "exhibitor": {
+    "booth": {
+      "title": "غرفه من",
+      "boothName": "نام غرفه",
+      "description": "توضیحات",
+      "category": "دسته‌بندی",
+      "tags": "برچسب‌ها",
+      "visibility": "نمایان‌پذیری",
+      "preview": "پیش‌نمایش غرفه"
+    },
+    "content": {
+      "title": "محتوای غرفه",
+      "upload": "بارگذاری فایل",
+      "images": "تصاویر",
+      "videos": "ویدئوها",
+      "documents": "اسناد",
+      "fileName": "نام فایل",
+      "size": "اندازه",
+      "uploaded": "بارگذاری شده",
+      "dropZone": "فایل‌ها را اینجا رها کنید یا کلیک کنید",
+      "supportedFormats": "پشتیبانی: JPG، PNG، MP4، PDF، PPTX، DOCX"
+    },
+    "chat": {
+      "title": "چت بازدیدکنندگان",
+      "conversations": "مکالمات",
+      "typeMessage": "پیام بنویسید...",
+      "send": "ارسال",
+      "noConversations": "مکالمه فعالی وجود ندارد"
+    },
+    "leads": {
+      "title": "جمع‌آوری سرنخ",
+      "visitor": "بازدیدکننده",
+      "email": "ایمیل",
+      "company": "شرکت",
+      "interactedAt": "زمان تعامل",
+      "notes": "یادداشت‌ها",
+      "export": "خروجی سرنخ‌ها",
+      "name": "نام",
+      "visitedAt": "تاریخ بازدید"
+    },
+    "sessions": {
+      "title": "جلسات من",
+      "sessionName": "جلسه",
+      "date": "تاریخ",
+      "attendees": "شرکت‌کنندگان"
+    }
+  },
+  "visitor": {
+    "tickets": {
+      "title": "بلیط‌های من",
+      "exhibition": "نمایشگاه",
+      "date": "تاریخ",
+      "ticketCode": "کد بلیط",
+      "type": "نوع",
+      "download": "دانلود",
+      "viewQR": "مشاهده QR",
+      "status": "وضعیت"
+    },
+    "joinedExhibitions": {
+      "title": "نمایشگاه‌های بازدید شده",
+      "exhibition": "نمایشگاه",
+      "visitedOn": "تاریخ بازدید",
+      "boothsVisited": "غرفه‌های بازدید شده"
+    },
+    "bookmarks": {
+      "title": "غرفه‌های نشانک شده",
+      "company": "شرکت",
+      "exhibition": "نمایشگاه",
+      "savedOn": "تاریخ ذخیره",
+      "visit": "بازدید غرفه"
+    },
+    "chatHistory": {
+      "title": "تاریخچه چت",
+      "with": "با",
+      "booth": "غرفه",
+      "lastMessage": "آخرین پیام",
+      "date": "تاریخ"
+    },
+    "reminders": {
+      "title": "یادآوری‌های جلسات",
+      "session": "جلسه",
+      "exhibition": "نمایشگاه",
+      "time": "زمان",
+      "remove": "حذف یادآوری"
+    }
+  }
+}

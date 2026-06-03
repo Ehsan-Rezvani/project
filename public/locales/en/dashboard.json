@@ -1,0 +1,233 @@
+{
+  "sidebar": {
+    "overview": "Overview",
+    "users": "Users",
+    "createOrganizer": "Create Organizer",
+    "analytics": "Analytics",
+    "exhibitions": "Exhibitions",
+    "exhibitors": "Exhibitors",
+    "boothAssignment": "Booth Assignment",
+    "sessions": "Sessions",
+    "liveControl": "Live Control",
+    "approvals": "Approvals",
+    "chatMonitor": "Chat Monitor",
+    "checkIn": "Visitor Check-in",
+    "myBooth": "My Booth",
+    "content": "Content",
+    "chat": "Chat",
+    "leads": "Leads",
+    "myTickets": "My Tickets",
+    "joinedExhibitions": "Joined Exhibitions",
+    "bookmarks": "Bookmarks",
+    "chatHistory": "Chat History",
+    "reminders": "Reminders",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "admin": {
+    "overview": {
+      "title": "System Overview",
+      "totalUsers": "Total Users",
+      "totalExhibitions": "Total Exhibitions",
+      "activeExhibitions": "Active Exhibitions",
+      "totalVisitors": "Total Visitors",
+      "recentActivity": "Recent Activity"
+    },
+    "users": {
+      "title": "User Management",
+      "addUser": "Add User",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "joined": "Joined",
+      "actions": "Actions"
+    },
+    "createOrganizer": {
+      "title": "Create Organizer",
+      "subtitle": "Create a new organizer account",
+      "name": "Full Name",
+      "email": "Email",
+      "organization": "Organization Name",
+      "phone": "Phone",
+      "submit": "Create Organizer"
+    },
+    "analytics": {
+      "title": "System Analytics",
+      "userGrowth": "User Growth",
+      "exhibitionStats": "Exhibition Statistics",
+      "visitorTrends": "Visitor Trends"
+    }
+  },
+  "organizer": {
+    "exhibitions": {
+      "title": "My Exhibitions",
+      "create": "Create Exhibition",
+      "name": "Exhibition Name",
+      "type": "Type",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "status": "Status",
+      "physical": "Physical",
+      "virtual": "Virtual",
+      "hybrid": "Hybrid"
+    },
+    "exhibitors": {
+      "title": "Exhibitors",
+      "company": "Company",
+      "contact": "Contact",
+      "boothNo": "Booth No.",
+      "status": "Status",
+      "manage": "Manage"
+    },
+    "boothAssignment": {
+      "title": "Booth Assignment",
+      "available": "Available Booths",
+      "assigned": "Assigned",
+      "unassigned": "Unassigned",
+      "boothId": "Booth ID",
+      "size": "Size",
+      "assignTo": "Assign To"
+    },
+    "sessions": {
+      "title": "Sessions",
+      "createSession": "Create Session",
+      "sessionTitle": "Title",
+      "speaker": "Speaker",
+      "startTime": "Start Time",
+      "duration": "Duration (min)",
+      "room": "Room / Link"
+    },
+    "analytics": {
+      "title": "Exhibition Analytics",
+      "visitors": "Visitors",
+      "boothVisits": "Booth Visits",
+      "sessionAttendance": "Session Attendance",
+      "leads": "Leads Generated"
+    }
+  },
+  "moderator": {
+    "liveControl": {
+      "title": "Live Control Panel",
+      "onlineNow": "Online Now",
+      "activeBooths": "Active Booths",
+      "activeSessions": "Active Sessions",
+      "startExhibition": "Start Exhibition",
+      "pauseExhibition": "Pause Exhibition",
+      "endExhibition": "End Exhibition"
+    },
+    "approvals": {
+      "title": "Exhibitor Approvals",
+      "pending": "Pending Approvals",
+      "company": "Company",
+      "exhibition": "Exhibition",
+      "submitted": "Submitted",
+      "approve": "Approve",
+      "reject": "Reject"
+    },
+    "chatMonitor": {
+      "title": "Chat Monitor",
+      "allChats": "All Conversations",
+      "booth": "Booth",
+      "messages": "Messages",
+      "lastActivity": "Last Activity",
+      "view": "View"
+    },
+    "checkIn": {
+      "title": "Visitor Check-in",
+      "scan": "Scan QR Code",
+      "manual": "Manual Entry",
+      "ticketCode": "Ticket Code",
+      "verify": "Verify",
+      "checkedIn": "Checked In",
+      "total": "Total Registered",
+      "recentCheckIns": "Recent Check-ins"
+    }
+  },
+  "exhibitor": {
+    "booth": {
+      "title": "My Booth",
+      "boothName": "Booth Name",
+      "description": "Description",
+      "category": "Category",
+      "tags": "Tags",
+      "visibility": "Visibility",
+      "preview": "Preview Booth"
+    },
+    "content": {
+      "title": "Booth Content",
+      "upload": "Upload File",
+      "images": "Images",
+      "videos": "Videos",
+      "documents": "Documents",
+      "fileName": "File Name",
+      "size": "Size",
+      "uploaded": "Uploaded",
+      "dropZone": "Drop files here or click to upload",
+      "supportedFormats": "Supports: JPG, PNG, MP4, PDF, PPTX, DOCX"
+    },
+    "chat": {
+      "title": "Visitor Chat",
+      "conversations": "Conversations",
+      "typeMessage": "Type a message...",
+      "send": "Send",
+      "noConversations": "No active conversations"
+    },
+    "leads": {
+      "title": "Lead Collection",
+      "visitor": "Visitor",
+      "email": "Email",
+      "company": "Company",
+      "interactedAt": "Interacted At",
+      "notes": "Notes",
+      "export": "Export Leads",
+      "name": "Name",
+      "visitedAt": "Visited At"
+    },
+    "sessions": {
+      "title": "My Sessions",
+      "sessionName": "Session",
+      "date": "Date",
+      "attendees": "Attendees"
+    }
+  },
+  "visitor": {
+    "tickets": {
+      "title": "My Tickets",
+      "exhibition": "Exhibition",
+      "date": "Date",
+      "ticketCode": "Ticket Code",
+      "type": "Type",
+      "download": "Download",
+      "viewQR": "View QR",
+      "status": "Status"
+    },
+    "joinedExhibitions": {
+      "title": "Joined Exhibitions",
+      "exhibition": "Exhibition",
+      "visitedOn": "Visited On",
+      "boothsVisited": "Booths Visited"
+    },
+    "bookmarks": {
+      "title": "Bookmarked Booths",
+      "company": "Company",
+      "exhibition": "Exhibition",
+      "savedOn": "Saved On",
+      "visit": "Visit Booth"
+    },
+    "chatHistory": {
+      "title": "Chat History",
+      "with": "With",
+      "booth": "Booth",
+      "lastMessage": "Last Message",
+      "date": "Date"
+    },
+    "reminders": {
+      "title": "Session Reminders",
+      "session": "Session",
+      "exhibition": "Exhibition",
+      "time": "Time",
+      "remove": "Remove Reminder"
+    }
+  }
+}
